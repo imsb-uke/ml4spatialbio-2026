@@ -416,6 +416,37 @@ table.dates th {
 table.dates tr:last-child td { border-bottom: none; }
 table.dates tr:hover td { background: var(--bg-alt); }
 
+/* ---------- Schedule table ---------- */
+
+section.schedule-wide {
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+}
+
+section.schedule-wide > .eyebrow,
+section.schedule-wide > h2,
+section.schedule-wide > table {
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  box-sizing: border-box;
+}
+
+table.schedule-table th,
+table.schedule-table td { padding: 0.7rem 0.9rem; vertical-align: top; }
+
+table.schedule-table td:first-child,
+table.schedule-table td:last-child,
+table.schedule-table th:first-child,
+table.schedule-table th:last-child { white-space: nowrap; }
+
+@media (max-width: 700px) {
+  table.schedule-table th,
+  table.schedule-table td { padding: 0.55rem 0.6rem; font-size: 0.88rem; }
+}
+
 .badge {
   display: inline-block;
   background: var(--accent);
