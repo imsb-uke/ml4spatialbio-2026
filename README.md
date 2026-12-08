@@ -33,7 +33,7 @@ Static site (plain HTML/CSS, no build step) for the NeurIPS 2026 workshop
 
 - **OpenReview submission link**: once your venue is live, edit the `href="#"` on the "OpenReview submission link" button in `cfp.html` to the real URL.
 - **Program Committee**: currently says "to be announced" on purpose (the real list wasn't finalized when this was built — see the accepted proposal for the preliminary/prospective names). Replace the placeholder note in both `index.html` and `cfp.html` with a `.grid.cols-2` of `.card` blocks (copy the pattern used for Organizers) once the PC is confirmed.
-- **Workshop date/room**: replace the `<span class="badge tbd">Date TBD</span>` badges once NeurIPS assigns your slot.
+- **Workshop room**: the workshop date is December 12, 2026; add the room once NeurIPS assigns it.
 - **Speaker photos**: add an `images/` folder and `<img>` tags inside each speaker `.card` if you want photos.
 - Every push to `main` updates the live site automatically — no rebuild needed.
 
