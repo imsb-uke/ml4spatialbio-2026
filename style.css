@@ -22,6 +22,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
+  overflow-x: hidden;
   font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   color: var(--text);
   background: var(--bg);
@@ -282,7 +283,10 @@ main {
 }
 
 section {
-  padding: 3.5rem 0;
+  /* full-width section (background and border), content stays aligned with the main column */
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: 3.5rem calc(50vw - 50%);
   border-bottom: 1px solid var(--border);
 }
 
@@ -419,13 +423,14 @@ table.dates tr:hover td { background: var(--bg-alt); }
 /* ---------- Schedule table ---------- */
 
 section.schedule-wide {
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
+  padding-left: 0;
+  padding-right: 0;
 }
 
 section.schedule-wide > .eyebrow,
 section.schedule-wide > h2,
-section.schedule-wide > table {
+section.schedule-wide > table,
+section.schedule-wide > p {
   max-width: 1240px;
   margin-left: auto;
   margin-right: auto;
