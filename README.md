@@ -7,6 +7,7 @@ Static site (plain HTML/CSS, no build step) for the NeurIPS 2026 workshop
 
 - `index.html` — home page (overview, dates, speakers, schedule, organizers, venue)
 - `cfp.html` — call for papers (topics, submission format, dates, OpenReview link placeholder)
+- `papers.html` — accepted papers (orals and posters with authors and OpenReview links)
 - `style.css` — shared styling
 - `.nojekyll` — tells GitHub Pages to skip the Jekyll build step (not needed for plain HTML)
 
